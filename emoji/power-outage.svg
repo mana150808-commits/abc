@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-labelledby="t d">
+  <title id="t">Power Outage</title>
+  <desc id="d">An unlit light bulb crossed by a red slash</desc>
+  <!-- Glass -->
+  <circle cx="400" cy="290" r="153" fill="#5F646E" stroke="#28282D" stroke-width="14"/>
+  <rect x="330" y="430" width="140" height="90" fill="#5F646E"/>
+  <!-- Broken filament -->
+  <path d="M330 220L380 320L420 250L470 330" fill="none" stroke="#3C3C41" stroke-width="12"/>
+  <!-- Screw base -->
+  <g fill="#AAAAAF" stroke="#28282D" stroke-width="8">
+    <rect x="324" y="524" width="152" height="30" rx="11"/>
+    <rect x="324" y="569" width="152" height="30" rx="11"/>
+    <rect x="324" y="614" width="152" height="30" rx="11"/>
+  </g>
+  <path d="M370 650H430L415 690H385Z" fill="#28282D"/>
+  <!-- Slash -->
+  <path d="M170 120L630 700" stroke="#E62828" stroke-width="48"/>
+</svg>

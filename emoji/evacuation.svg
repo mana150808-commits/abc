@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-labelledby="t d">
+  <title id="t">Evacuation / Emergency Exit</title>
+  <desc id="d">A white figure running toward a door with an arrow, on a green tile</desc>
+  <rect x="60" y="110" width="680" height="580" rx="70" fill="#149650"/>
+  <!-- Door -->
+  <path fill="#fff" fill-rule="evenodd" d="M520 190H660V610H520ZM545 215V610H635V215Z"/>
+  <!-- Running figure -->
+  <circle cx="335" cy="225" r="35" fill="#fff"/>
+  <g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M330 280L290 420" stroke-width="46"/>
+    <path d="M320 300L400 340L450 310M320 300L240 340L210 400" stroke-width="30"/>
+    <path d="M290 420L380 480V580M290 420L230 500L150 520" stroke-width="34"/>
+  </g>
+  <!-- Arrow -->
+  <path d="M415 562H452V530L508 590L452 650V618H415Z" fill="#fff"/>
+</svg>

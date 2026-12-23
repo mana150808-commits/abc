@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-labelledby="t d">
+  <title id="t">Earthquake</title>
+  <desc id="d">A tilted house over cracked ground with shake lines</desc>
+  <!-- Ground and crack -->
+  <rect x="60" y="580" width="680" height="140" fill="#966946"/>
+  <path d="M330 580L380 620L350 650L410 700L380 720H440L400 690L450 650L410 615L440 580Z" fill="#3C2819"/>
+  <!-- House, tilted 9 degrees -->
+  <g transform="rotate(-9 400 560)" stroke="#5A3C14" stroke-linejoin="round">
+    <rect x="257" y="337" width="286" height="216" fill="#FFD666" stroke-width="14"/>
+    <path d="M220 345L400 190L580 345Z" fill="#DC463C" stroke-width="14"/>
+    <rect x="365" y="445" width="70" height="108" fill="#8C5A28" stroke-width="10"/>
+    <rect x="284" y="374" width="52" height="42" fill="#96D2FF" stroke-width="8"/>
+    <rect x="464" y="374" width="52" height="42" fill="#96D2FF" stroke-width="8"/>
+  </g>
+  <!-- Shake lines -->
+  <g fill="none" stroke="#505050" stroke-width="14" stroke-linecap="round">
+    <path d="M102 292A43 33 0 0 1 102 228M102 362A43 33 0 0 1 102 298M102 432A43 33 0 0 1 102 368"/>
+    <path d="M698 228A43 33 0 0 1 698 292M698 298A43 33 0 0 1 698 362M698 368A43 33 0 0 1 698 432"/>
+  </g>
+</svg>
